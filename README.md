@@ -33,24 +33,6 @@
 
 ---
 
-### GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=asmaanewigy-dev&theme=tokyonight" alt="GitHub Stats" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=asmaanewigy-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asmaanewigy-dev&theme=tokyonight" alt="Top Languages by Repo" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=asmaanewigy-dev&theme=tokyonight" alt="Top Languages by Commit" />
-
-</div>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asmaanewigy-dev&theme=tokyonight" width="100%" alt="Contribution Graph" />
-
----
-
 ### Snake eating my contributions
 
 <div align="center">
