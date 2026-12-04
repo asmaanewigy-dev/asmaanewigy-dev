@@ -63,6 +63,16 @@
 
 <div align="center">
 
+### Let's Connect
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asmaa.newigy@smicolon.com)
+
+</div>
+
+---
+
+<div align="center">
+
 <img src="https://github-trophies.vercel.app/?username=asmaanewigy-dev&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="Trophies" />
 
 </div>
